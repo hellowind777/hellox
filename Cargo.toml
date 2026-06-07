@@ -63,7 +63,7 @@ tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
 uuid = { version = "1", features = ["v4", "serde"] }
 regex = "1"
 scraper = "0.26"
-lopdf = "0.40"
+lopdf = "0.41"
 similar = "3"
 rustyline = "18"
 sys-locale = "0.3"
